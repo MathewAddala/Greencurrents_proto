@@ -1,0 +1,37 @@
+[
+  {
+    "house_id": "H1",
+    "generated_kwh": 1.94,
+    "consumed_kwh": 0.6,
+    "net_kwh": 1.34,
+    "timestamp": "2025-09-13T18:22:14"
+  },
+  {
+    "house_id": "H2",
+    "generated_kwh": 2.57,
+    "consumed_kwh": 0.07,
+    "net_kwh": 2.5,
+    "timestamp": "2025-09-13T18:22:14"
+  },
+  {
+    "house_id": "H3",
+    "generated_kwh": 0.97,
+    "consumed_kwh": 0.63,
+    "net_kwh": 0.34,
+    "timestamp": "2025-09-13T18:22:14"
+  },
+  {
+    "house_id": "H4",
+    "generated_kwh": 0.42,
+    "consumed_kwh": 0.55,
+    "net_kwh": -0.13,
+    "timestamp": "2025-09-13T18:22:14"
+  },
+  {
+    "house_id": "H5",
+    "generated_kwh": 0.67,
+    "consumed_kwh": 0.11,
+    "net_kwh": 0.56,
+    "timestamp": "2025-09-13T18:22:14"
+  }
+]

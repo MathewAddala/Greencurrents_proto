@@ -1,0 +1,20 @@
+[
+  {
+    "trade_id": "451a8374-e215-4519-9a64-f53ba6a1b90b",
+    "seller": "H1",
+    "buyer": "H3",
+    "kwh": 1.0,
+    "price": 4.0,
+    "timestamp": "2025-09-13T18:22:46",
+    "carbon_kg": 0.9
+  },
+  {
+    "trade_id": "7fb64fa0-ef1b-4c99-baff-9de89efb68d3",
+    "seller": "H2",
+    "buyer": "H1",
+    "kwh": 1.0,
+    "price": 4.0,
+    "timestamp": "2025-09-13T18:23:13",
+    "carbon_kg": 0.9
+  }
+]
